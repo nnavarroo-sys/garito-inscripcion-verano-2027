@@ -240,6 +240,7 @@ var API = String(window.GARITO_API || '').trim();
 var CONFIGURED = /^https:\/\/script\.google(usercontent)?\.com\/\S+/.test(API);
 var TZ = 'America/Santiago';
 var NOMBRE_FECHA = 'Fecha regular';
+var LINK = 'https://nnavarroo-sys.github.io/garito-inscripcion-verano-2027/'; // va al final del mensaje de WhatsApp
 var DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
 var DIAS3 = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
 var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
@@ -418,6 +419,8 @@ function waText(B) {
     out.push('RESERVAS');
     for (var j = B.cupos; j < B.list.length; j++) out.push(line(j));
   }
+  out.push('');
+  out.push('📝 Inscríbete aquí: ' + LINK);
   return out.join('\n');
 }
 

@@ -46,7 +46,7 @@ Página de inscripción para las fechas regulares de la Temporada de Verano 2027
   - Agregar, editar o quitar parejas, marcar **Pago al día** o **Moroso**, y mover parejas con **Subir** y **Bajar un puesto**.
   - Pegar el mensaje de WhatsApp para reemplazar la lista.
 - **No puede haber dos fechas el mismo día:** la app de la Temporada de Verano 2027 busca la lista de cada fecha por su día.
-- **Mensaje para el grupo:** el botón *Copiar para WhatsApp* arma la lista con el formato de siempre.
+- **Mensaje para el grupo:** el botón *Copiar para WhatsApp* arma la lista con el formato de siempre y termina con el enlace para inscribirse: https://nnavarroo-sys.github.io/garito-inscripcion-verano-2027/
 - **La planilla:**
   - La hoja **Fechas** tiene los datos de cada fecha. Una fecha borrada queda marcada en la columna *Borrada*.
   - La hoja **Inscripciones** tiene todas las parejas, incluso las que se bajaron.
